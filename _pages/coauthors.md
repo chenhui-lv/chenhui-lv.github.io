@@ -1,7 +1,7 @@
 ---
 title: "Coauthors"
 layout: gridlay
-sitemap: false
+sitemap: true
 permalink: /coauthors/
 ---
 
@@ -13,8 +13,14 @@ permalink: /coauthors/
 
 ### Frequent coauthors
 
+Coauthors with at least two joint papers listed in Publications; each distinct paper is counted once.
+
 **(8+)**
 * (8): <a href="http://staff.ustc.edu.cn/~koolen/" target="_blank" style="text-decoration: none; color: var(--accent);">Jack H. Koolen</a>
 
 **(2-3)**
-* (2): <a href="https://faculty.ustc.edu.cn/houxinmin/zh_CN/index/997099/list/index.htm" target="_blank" style="text-decoration: none; color: var(--accent);">Xinmin Hou</a>, Wei Jin, Jongyook Park, <a href="https://math.shu.edu.cn/info/1021/16419.htm" target="_blank" style="text-decoration: none; color: var(--accent);">Qianqian Yang</a>
+* (2): <a href="https://faculty.ustc.edu.cn/houxinmin/zh_CN/index/997099/list/index.htm" target="_blank" style="text-decoration: none; color: var(--accent);">Xinmin Hou</a>
+* (2): Wei Jin
+* (2): Jongyook Park
+* (2): <a href="https://math.shu.edu.cn/info/1021/16419.htm" target="_blank" style="text-decoration: none; color: var(--accent);">Qianqian Yang</a>
+* (2): <a href="https://researchers.ms.unimelb.edu.au/~sanming@unimelb/" target="_blank" style="text-decoration: none; color: var(--accent);">Sanming Zhou</a>

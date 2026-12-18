@@ -1,7 +1,7 @@
 ---
 title: "Home"
 layout: homelay
-sitemap: false
+sitemap: true
 permalink: /
 ---
 
@@ -36,9 +36,9 @@ My name is Chenhui Lv (吕晨晖 in Chinese). I am currently pursuing a Ph.D. at
 </p>
 
 <p style="margin-bottom: 15px;">
-  <a href="https://arxiv.org/abs/2506.04964" target="_blank" style="color: rgb(42, 67, 227); font-weight: bold; text-decoration: none;">An improved bound for strongly regular graphs with smallest eigenvalue -m</a><br>
-  Jack Koolen, Chenhui Lv, Greg Markowsky, Jongyook Park<br>
-  <span style="color: rgb(224, 76, 76); font-style: italic;">To appear in Combinatorica</span> (2026)
+  <a href="https://doi.org/10.1007/s00493-026-00229-8" target="_blank" style="color: rgb(42, 67, 227); font-weight: bold; text-decoration: none;">An Improved Bound for Strongly Regular Graphs with Smallest Eigenvalue -m</a><br>
+  Jack H. Koolen, Chenhui Lv, Greg Markowsky, Jongyook Park<br>
+  <span style="color: rgb(224, 76, 76); font-style: italic;">Combinatorica 46(6), Article 34</span> (2026)
 </p>
 
 <p style="margin-bottom: 15px;">

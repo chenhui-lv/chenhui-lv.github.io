@@ -1,5 +1,17 @@
 # 网站维护流程
 
+## 2026-12-18 学术内容与站点地图更新（本地，未发布）
+- 将 KLMP2026 从待刊改为已发表，补齐 Combinatorica 46(6), Article 34 (2026) 和 DOI 10.1007/s00493-026-00229-8；作者名按正式记录统一为 Jack H. Koolen。首页精选同步更新，并链接正式 DOI，论文页保留 arXiv 入口。
+- 依据 [Springer 正式页面](https://link.springer.com/article/10.1007/s00493-026-00229-8) 及 Crossref 元数据核实：在线发表日期为 2026-11-13，34 为文章号而非页码；BibTeX 使用 eid 字段，页面模板显示卷期、文章号及年份。
+- 依据 [arXiv:2612.27624](https://arxiv.org/abs/2612.27624) 新增 The Aldous property for normal Cayley graphs on symmetric groups defined by support sizes，作者 Chenhui Lv、Sanming Zhou，提交日期 2026-12-16；引用键 LZ2026Support。该文与 2607.29018 是不同论文，仅加入 Publications，不加入首页精选。
+- 合作次数按不同论文去重，合并已核实的姓名变体；大于等于 2 次时逐人列入 Frequent coauthors：Jack H. Koolen 8 次，Xinmin Hou、Wei Jin、Jongyook Park、Qianqian Yang、Sanming Zhou 各 2 次。总合作者数仍为 15，无需新增姓名；AGENTS.md 已同步阈值及逐人显示规则。
+- 首页、Publications、Coauthors、About My Name 进入 sitemap.xml；示例内容的排除配置不变。DOI 按钮统一采用 HTTPS。
+- Windows 本地冻结锁文件、生产模式 Jekyll 构建通过；共 15 条唯一引用键（8 篇预印本、7 篇期刊论文）。6 个 HTML 页面的 12 个不同站内目标存在，HTML id 无重复，引用按钮目标完整，新增论文已进入搜索索引。
+- 浏览器检查首页、论文页和合作者页：实际页面宽度 1440、390 均无横向溢出；新论文仅在完整列表中显示，正式发表信息正确，BIB 展开/收起正常。筛选仅保留匹配行，无空白占位；无匹配提示和清空恢复 15 条正常，手机导航保持本地地址，浏览器错误/警告日志为空。手机宽度模拟不等同于实机测试。
+- 模板页面、3 份模板 PDF、17 张模板图片和 CNAME 仍不在产物中；原文件保留，维护文档继续排除发布。依赖锁文件、Bootstrap、JavaScript、身份数据、发布配置未改，git diff --check 通过。
+- 外链剩余限制：旧 DOI 10.1080/03081087.2019.1628911 及 Greg Markowsky 的 Monash 页面在本机自动请求中仍返回 403；Crossref 核实前者对应正确论文，Monash 官方页面可由网页检索读取。保留有效来源，不将访问限制判为链接失效；未宣称全部外链均可自动访问。
+- CV、ORCID、近期学术活动和身份称谓按用户要求暂缓。本轮未执行 Ubuntu/Actions 构建，未提交、推送或部署。撤回本轮改动时应逐项审查差异，恢复相关源码后重新构建，不直接修改生成目录。
+
 ## 更新前
 1. 明确本次内容、信息来源及公开范围。
 2. 检查 Git 状态，记录当前提交，保护已有未提交修改。
@@ -7,7 +19,7 @@
 
 ## 内容更新
 - 新增论文默认加入 Publications；只有用户指定为精选论文时才加入首页 Selected papers。
-- 新合作者同步加入 Coauthors；合作次数超过 2 次时按现有格式更新 Frequent coauthors。按不同论文去重统计，核实姓名拼写变体，保留已有 2 次条目。
+- 新合作者同步加入 Coauthors；合作次数大于等于 2 次的合作者在 Frequent coauthors 中逐人单独列出，沿用现有分组及次数格式。按不同论文去重统计，核实姓名拼写变体。
 - 简介：检查 _pages/home.md、_config.yml 和 _data/pi.yml。
 - 论文：更新 assets/ref.bib，检查唯一引用键、作者顺序、标题、年份、状态和 DOI/arXiv。
 - 精选论文：同步核对首页手工列表及相关合作者统计。
@@ -82,7 +94,8 @@
 - [x] 确定 package-lock.json 纳入版本管理，固定 esbuild 0.25.0，保持 Bootstrap 5.3.3，并完成本地构建验证（2026-10-29）。
 - [x] 在 Ubuntu 上实际验证 npm 锁文件安装、JavaScript 重建和压缩产物一致性；提交 42544cd 的 [Actions 40798127957](https://github.com/chenhui-lv/chenhui-lv.github.io/actions/runs/40798127957) 全部通过，package.json/package-lock.json 无差异，Upload artifact 与 deploy 均 skipped（2026-10-29）。
 - [x] 修复页脚闭合标签，并完成电脑宽度 1440、手机宽度 390 的浏览器检查。
-- [ ] 确认核心页面 sitemap: false 设置是否符合搜索引擎收录意图；手机实机测试尚未执行。
+- [x] 将首页、Publications、Coauthors 和 About My Name 四个公开页面纳入站点地图（2026-12-18）；模板排除规则保留。
+- [ ] 手机实机测试尚未执行；浏览器手机宽度检查不等同于实机测试。
 - [x] 推送 main 后确认仅构建、不上传产物、不部署；获单独授权后手动部署并完成线上验收。
 
 早期条目记录当时的本地审查状态；当前已完成的线上验证以“成功发布与线上验收”记录为准。未完成事项保留在上述待办中。

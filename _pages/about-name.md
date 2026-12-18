@@ -1,7 +1,7 @@
 ---
 layout: gridlay
 title: About My Name
-sitemap: false
+sitemap: true
 permalink: /about-name/
 ---
 
